@@ -1,0 +1,49 @@
+CARDIOSENSE - FINAL MODEL PERFORMANCE REPORT
+============================================================
+
+Dataset: Heart Disease UCI
+Total Samples: 303
+Features Used: 28
+
+DATA SPLIT:
+------------------------------------------------------------
+Training Set: 242 samples (80%)
+Testing Set: 61 samples (20%)
+
+MODEL DETAILS:
+------------------------------------------------------------
+Model Used: Random Forest Classifier
+Model File: models/final_model.pkl
+Feature Names: models/feature_names.pkl
+Metadata: models/model_info.json
+
+EVALUATION METRICS (Test Set):
+------------------------------------------------------------
+Accuracy:       0.8852
+AUC Score:      0.9502
+
+Classification Report:
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+  No Disease       0.93      0.85      0.89        33
+     Disease       0.84      0.93      0.88        28
+
+    accuracy                           0.89        61
+   macro avg       0.89      0.89      0.89        61
+weighted avg       0.89      0.89      0.89        61
+
+SUMMARY:
+------------------------------------------------------------
+✓ Model trained and evaluated successfully
+✓ Model saved for deployment
+✓ Feature names and metadata stored
+✓ Model load test passed (prediction check successful)
+
+EXTRA NOTES FOR CLARIFICATION:
+------------------------------------------------------------
+- The model achieves high accuracy and AUC, indicating strong predictive performance.
+- Balanced precision/recall across both classes.
+- Minimal overfitting observed between training and testing sets.
+- Model ready for integration with Streamlit UI or API deployment.
+
